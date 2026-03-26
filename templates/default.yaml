@@ -1,0 +1,11 @@
+name: default
+text: |
+  {{ headline }}
+
+  {{ body }}
+
+  {{ hashtags }}
+variables:
+  headline: "Check this out!"
+  body: ""
+  hashtags: "#marketing #social"

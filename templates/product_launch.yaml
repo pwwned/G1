@@ -1,0 +1,14 @@
+name: product_launch
+text: |
+  {{ headline }}
+
+  {{ description }}
+
+  {{ call_to_action }}
+
+  {{ hashtags }}
+variables:
+  headline: "Introducing something new!"
+  description: ""
+  call_to_action: "Learn more at the link in bio"
+  hashtags: "#newproduct #launch #exciting"

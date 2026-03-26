@@ -1,0 +1,14 @@
+name: promotion
+text: |
+  {{ headline }}
+
+  {{ offer_details }}
+
+  {{ urgency }}
+
+  {{ hashtags }}
+variables:
+  headline: "Special Offer!"
+  offer_details: ""
+  urgency: "Limited time only!"
+  hashtags: "#sale #deal #offer"
